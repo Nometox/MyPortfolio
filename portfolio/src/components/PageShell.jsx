@@ -1,4 +1,3 @@
-// Shared wrapper so every landing page has the same spacing + heading style.
 export default function PageShell({ title, intro, children }) {
   return (
     <section className="min-h-screen animate-fade-in px-[9%] pt-32 pb-32">

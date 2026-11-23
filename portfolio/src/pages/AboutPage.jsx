@@ -10,7 +10,6 @@ export default function AboutPage() {
   return (
     <PageShell title={<>About <span className="text-accent">Me</span></>}>
       <div className="grid items-center gap-20 lg:grid-cols-[1.2fr_1fr] lg:gap-28">
-        {/* Text side */}
         <div className="space-y-10">
           <div className="max-w-xl space-y-4 text-base leading-relaxed lg:text-lg">
             <p>
@@ -49,7 +48,6 @@ export default function AboutPage() {
           </div>
         </div>
  
-        {/* Photo side: tilted frame with an offset outline behind it */}
         <div className="group relative mx-auto w-[70vw] max-w-sm lg:w-full lg:max-w-md">
           <div className="absolute inset-0 translate-x-4 translate-y-4 rotate-6 rounded-[2.5rem] border-2 border-accent transition duration-500 group-hover:translate-x-6 group-hover:translate-y-6 group-hover:rotate-[10deg]" />
           <img

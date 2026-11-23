@@ -25,8 +25,8 @@ export const projects = [
     type: "game",
     desc: "I made this game in Unity for a global game jam. It's a 3d game where you walk and can only see for a couple seconds before dying.",
     tags: ["Unity", "C#"],
-    image: "",
-    live: "",
+    image: "/gameImage.png",
+    live: "https://globalgamejam.org/games/2026/last-man-watching-8",
     code: "https://github.com/Nometox/GameJamMask",
   },
   {
