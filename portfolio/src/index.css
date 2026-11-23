@@ -1,0 +1,62 @@
+@import "tailwindcss";
+ 
+/* Theme colors. Dark is the default, light overrides when data-theme="light". */
+:root {
+  --base: #000000;
+  --surface: #161616;
+  --ink: #ffffff;
+  color-scheme: dark;
+}
+ 
+:root[data-theme="light"] {
+  --base: #f4f4f5;
+  --surface: #ffffff;
+  --ink: #161616;
+  color-scheme: light;
+}
+ 
+@theme {
+  --color-accent: #b74b4b;
+  --font-sans: "Poppins", sans-serif;
+ 
+  --animate-blink: blink 0.7s step-end infinite;
+  @keyframes blink { 50% { opacity: 0; } }
+ 
+  --animate-pop: pop 0.25s ease-out;
+  @keyframes pop {
+    from { opacity: 0; transform: scale(0.9) translateY(20px); }
+    to   { opacity: 1; transform: scale(1) translateY(0); }
+  }
+ 
+  --animate-fade-in: fade-in 0.2s ease-out;
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+}
+ 
+/* Makes bg-page, bg-surface, text-ink etc. follow the CSS variables above.
+   Don't name a color "base": Tailwind's text-base (font size) would turn into a text color. */
+@theme inline {
+  --color-page: var(--base);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+}
+ 
+html {
+  scroll-behavior: smooth;
+}
+ 
+/* Same selection look in both themes (the browser default flips with the theme). */
+::selection {
+  background: var(--color-accent);
+  color: #ffffff;
+}
+ 
+body {
+  background-color: var(--base);
+  color: var(--ink);
+  overflow-x: hidden;
+  transition: background-color 0.3s, color 0.3s;
+}
+ 
