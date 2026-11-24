@@ -23,29 +23,11 @@ export const projects = [
   {
     title: "Last man watching",
     type: "game",
-    desc: "I made this game in Unity for a global game jam. It's a 3d game where you walk and can only see for a couple seconds before dying.",
+    desc: "At Global Game Jam Groningen, I worked on a horror game built to keep players on edge. I built a random horror event system plus heartbeat and footstep audio to build tension. I also made the vignette effects and a blindfold mechanic that limits what the player can see. On top of that, I put together the cutscenes and the win flow that tie the whole experience together.",
     tags: ["Unity", "C#"],
     image: "/gameImage.png",
     live: "https://globalgamejam.org/games/2026/last-man-watching-8",
     code: "https://github.com/Nometox/GameJamMask",
-  },
-  {
-    title: "Project",
-    type: "web",
-    desc: "Placement.",
-    tags: ["React", "Tailwind"],
-    image: "",
-    live: "",
-    code: "",
-  },
-  {
-    title: "Project",
-    type: "3d",
-    desc: "Placement.",
-    tags: ["Three.js"],
-    image: "",
-    live: "",
-    code: "",
   },
 ];
  
