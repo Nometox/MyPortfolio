@@ -14,7 +14,7 @@ export default function Home() {
     >
       <div>
         <img
-          src="/main.png"
+          src={`${import.meta.env.BASE_URL}main.png`}
           alt="Ahmad"
           className="w-[70vw] cursor-pointer rounded-full shadow-[0_0_25px_var(--color-accent)] transition-transform duration-300 hover:scale-105 lg:w-[32vw]"
         />

@@ -51,7 +51,7 @@ export default function AboutPage() {
         <div className="group relative mx-auto w-[70vw] max-w-sm lg:w-full lg:max-w-md">
           <div className="absolute inset-0 translate-x-4 translate-y-4 rotate-6 rounded-[2.5rem] border-2 border-accent transition duration-500 group-hover:translate-x-6 group-hover:translate-y-6 group-hover:rotate-[10deg]" />
           <img
-            src="/dog_selfie.png"
+            src={`${import.meta.env.BASE_URL}dog_selfie.png`}
             alt="Ahmad"
             className="relative aspect-[4/5] w-full -rotate-3 rounded-[2.5rem] object-cover shadow-[0_0_25px_var(--color-accent)] transition duration-500 group-hover:rotate-0"
           />

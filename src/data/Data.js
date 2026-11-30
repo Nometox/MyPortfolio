@@ -17,7 +17,7 @@ export const skills = [
 ];
  
 // type: "game" | "web" | "3d"  (picks the placeholder icon)
-// image: put a path like "/projects/one.png" to replace the placeholder
+// image: put a filename like "projects/one.png" (with BASE_URL prefix) to replace the placeholder
 // live / code: leave "" to hide the button
 export const projects = [
   {
@@ -25,7 +25,7 @@ export const projects = [
     type: "game",
     desc: "At Global Game Jam Groningen, I worked on a horror game built to keep players on edge. I built a random horror event system plus heartbeat and footstep audio to build tension. I also made the vignette effects and a blindfold mechanic that limits what the player can see. On top of that, I put together the cutscenes and the win flow that tie the whole experience together.",
     tags: ["Unity", "C#"],
-    image: "/gameImage.png",
+    image: `${import.meta.env.BASE_URL}gameImage.png`,
     live: "https://globalgamejam.org/games/2026/last-man-watching-8",
     code: "https://github.com/Nometox/GameJamMask",
   },
