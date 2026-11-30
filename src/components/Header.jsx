@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { FaBars, FaXmark } from "react-icons/fa6";
  
 const links = [
@@ -9,13 +9,24 @@ const links = [
  
 export default function Header({ route }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Fade the name out once the page is scrolled down a bit.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 50);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
  
   return (
     <header className="fixed top-0 left-0 z-50 flex w-full items-center justify-between px-[9%] py-6">
       <a
         href="#/"
         onClick={() => setMenuOpen(false)}
-        className="cursor-pointer text-3xl font-extrabold text-accent transition-transform duration-500 hover:scale-110 lg:text-4xl"
+        className={`cursor-pointer text-3xl font-extrabold text-accent transition-all duration-500 hover:scale-110 lg:text-4xl ${
+          scrolled ? "pointer-events-none -translate-y-2 opacity-0" : "opacity-100"
+        }`}
       >
         Ahmad Kaaka
       </a>

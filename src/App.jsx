@@ -34,13 +34,13 @@ export default function App() {
   const Page = pages[route];
  
   return (
-    <>
+    <div className="flex min-h-screen flex-col">
       <Header route={route} />
-      <main>
+      <main className="flex-1">
         <Page />
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
  

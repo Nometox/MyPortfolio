@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <section
       id="home"
-      className="flex min-h-screen flex-col items-center justify-center gap-16 px-[9%] pt-28 pb-28 lg:flex-row lg:gap-32"
+      className="flex min-h-screen flex-col items-center justify-center gap-16 px-[9%] pt-28 pb-16 lg:flex-row lg:gap-32"
     >
       <div>
         <img
