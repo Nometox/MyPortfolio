@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-/* Theme colors. Dark is the default, light overrides when data-theme="light". */
 :root {
   --base: #000000;
   --surface: #161616;
@@ -54,8 +53,6 @@
   }
 }
 
-/* Makes bg-page, bg-surface, text-ink etc. follow the CSS variables above.
-   Don't name a color "base": Tailwind's text-base (font size) would turn into a text color. */
 @theme inline {
   --color-page: var(--base);
   --color-surface: var(--surface);
@@ -66,7 +63,6 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Same selection look in both themes (the browser default flips with the theme). */
 ::selection {
   background: var(--color-accent);
   color: #ffffff;
